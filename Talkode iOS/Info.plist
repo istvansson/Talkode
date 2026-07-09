@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>A Talkode a diktáláshoz használja a mikrofont. A feldolgozás az eszközön történik.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>A Talkode a helyi hálózaton küldi a hangot a Mac-nek feldolgozásra.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_talkode-stt._tcp</string>
+		<string>_talkode-stt._udp</string>
+	</array>
+</dict>
+</plist>

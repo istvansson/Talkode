@@ -1,0 +1,1415 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		050867322FFCDF5900095AEE /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867182FFCDF5900095AEE /* HotkeyManager.swift */; };
+		050867332FFCDF5900095AEE /* LlamaEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672F2FFCDF5900095AEE /* LlamaEngine.swift */; };
+		050867342FFCDF5900095AEE /* ModelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867282FFCDF5900095AEE /* ModelManager.swift */; };
+		050867352FFCDF5900095AEE /* StreamingSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672C2FFCDF5900095AEE /* StreamingSanitizer.swift */; };
+		050867362FFCDF5900095AEE /* TextInserter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867222FFCDF5900095AEE /* TextInserter.swift */; };
+		050867372FFCDF5900095AEE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867272FFCDF5900095AEE /* KeychainHelper.swift */; };
+		050867382FFCDF5900095AEE /* WhisperTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867302FFCDF5900095AEE /* WhisperTranscriber.swift */; };
+		050867392FFCDF5900095AEE /* InferenceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671A2FFCDF5900095AEE /* InferenceEngine.swift */; };
+		0508673A2FFCDF5900095AEE /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867242FFCDF5900095AEE /* AudioRecorder.swift */; };
+		0508673B2FFCDF5900095AEE /* NetworkPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867292FFCDF5900095AEE /* NetworkPayload.swift */; };
+		0508673C2FFCDF5900095AEE /* HUDWindowManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867192FFCDF5900095AEE /* HUDWindowManager.swift */; };
+		0508673D2FFCDF5900095AEE /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867202FFCDF5900095AEE /* PermissionsManager.swift */; };
+		0508673E2FFCDF5900095AEE /* OutputSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672A2FFCDF5900095AEE /* OutputSanitizer.swift */; };
+		0508673F2FFCDF5900095AEE /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867262FFCDF5900095AEE /* HistoryStore.swift */; };
+		050867402FFCDF5900095AEE /* MacSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671D2FFCDF5900095AEE /* MacSettingsView.swift */; };
+		050867422FFCDF5900095AEE /* MacContextTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671C2FFCDF5900095AEE /* MacContextTracker.swift */; };
+		050867442FFCDF5900095AEE /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672B2FFCDF5900095AEE /* PromptBuilder.swift */; };
+		050867452FFCDF5900095AEE /* AudioSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867252FFCDF5900095AEE /* AudioSample.swift */; };
+		050867462FFCDF5900095AEE /* MultipeerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671E2FFCDF5900095AEE /* MultipeerManager.swift */; };
+		050867472FFCDF5900095AEE /* TalkodeMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867212FFCDF5900095AEE /* TalkodeMacApp.swift */; };
+		050867482FFCDF5900095AEE /* PasteboardSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671F2FFCDF5900095AEE /* PasteboardSnapshot.swift */; };
+		0508674A2FFCDF5900095AEE /* TalkodeSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672D2FFCDF5900095AEE /* TalkodeSettings.swift */; };
+		0508674C2FFCDF5900095AEE /* LocalDictationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508671B2FFCDF5900095AEE /* LocalDictationManager.swift */; };
+		0508679D2FFD71C700095AEE /* TalkodeKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 050867962FFD71C700095AEE /* TalkodeKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		050867A32FFD725E00095AEE /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867242FFCDF5900095AEE /* AudioRecorder.swift */; };
+		050867A42FFD725E00095AEE /* AudioRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867242FFCDF5900095AEE /* AudioRecorder.swift */; };
+		050867A52FFD726900095AEE /* AudioSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867252FFCDF5900095AEE /* AudioSample.swift */; };
+		050867A62FFD726900095AEE /* AudioSample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867252FFCDF5900095AEE /* AudioSample.swift */; };
+		050867A72FFD726F00095AEE /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867262FFCDF5900095AEE /* HistoryStore.swift */; };
+		050867A92FFD727600095AEE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867272FFCDF5900095AEE /* KeychainHelper.swift */; };
+		050867AA2FFD727600095AEE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867272FFCDF5900095AEE /* KeychainHelper.swift */; };
+		050867AB2FFD727E00095AEE /* ModelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867282FFCDF5900095AEE /* ModelManager.swift */; };
+		050867AD2FFD728400095AEE /* NetworkPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867292FFCDF5900095AEE /* NetworkPayload.swift */; };
+		050867AE2FFD728400095AEE /* NetworkPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867292FFCDF5900095AEE /* NetworkPayload.swift */; };
+		050867AF2FFD728A00095AEE /* OutputSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672A2FFCDF5900095AEE /* OutputSanitizer.swift */; };
+		050867B02FFD728A00095AEE /* OutputSanitizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672A2FFCDF5900095AEE /* OutputSanitizer.swift */; };
+		050867B12FFD729000095AEE /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672B2FFCDF5900095AEE /* PromptBuilder.swift */; };
+		050867B22FFD729000095AEE /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672B2FFCDF5900095AEE /* PromptBuilder.swift */; };
+		050867B52FFD729F00095AEE /* TalkodeSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672D2FFCDF5900095AEE /* TalkodeSettings.swift */; };
+		050867B62FFD729F00095AEE /* TalkodeSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672D2FFCDF5900095AEE /* TalkodeSettings.swift */; };
+		050867B72FFD72D800095AEE /* LlamaEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0508672F2FFCDF5900095AEE /* LlamaEngine.swift */; };
+		050867B82FFD72DE00095AEE /* WhisperTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867302FFCDF5900095AEE /* WhisperTranscriber.swift */; };
+		050867B92FFD730300095AEE /* IOSDictationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867112FFCDF5900095AEE /* IOSDictationManager.swift */; };
+		050867BA2FFD730B00095AEE /* TalkodeiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867122FFCDF5900095AEE /* TalkodeiOSApp.swift */; };
+		050867BB2FFD731B00095AEE /* CloudFallbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867142FFCDF5900095AEE /* CloudFallbackManager.swift */; };
+		050867BC2FFD732600095AEE /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867152FFCDF5900095AEE /* KeyboardViewController.swift */; };
+		050867BD2FFD732E00095AEE /* MultipeerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050867162FFCDF5900095AEE /* MultipeerClient.swift */; };
+		050867C22FFD750600095AEE /* llama.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BE2FFD74ED00095AEE /* llama.xcframework */; };
+		050867C32FFD750600095AEE /* llama.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BE2FFD74ED00095AEE /* llama.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		050867C52FFD750800095AEE /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BF2FFD74ED00095AEE /* whisper.xcframework */; };
+		050867C62FFD750800095AEE /* whisper.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BF2FFD74ED00095AEE /* whisper.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		050867CE2FFFC8BA00095AEE /* llama.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BE2FFD74ED00095AEE /* llama.xcframework */; };
+		050867CF2FFFC8BA00095AEE /* llama.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BE2FFD74ED00095AEE /* llama.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		050867D02FFFC8BA00095AEE /* whisper.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BF2FFD74ED00095AEE /* whisper.xcframework */; };
+		050867D12FFFC8BA00095AEE /* whisper.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 050867BF2FFD74ED00095AEE /* whisper.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		050866C52FFCDD9700095AEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 050866AF2FFCDD9500095AEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 050866B62FFCDD9500095AEE;
+			remoteInfo = Talkode;
+		};
+		050866CF2FFCDD9700095AEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 050866AF2FFCDD9500095AEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 050866B62FFCDD9500095AEE;
+			remoteInfo = Talkode;
+		};
+		050866F22FFCDE6800095AEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 050866AF2FFCDD9500095AEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 050866E42FFCDE6600095AEE;
+			remoteInfo = "Talkode iOS";
+		};
+		050866FC2FFCDE6800095AEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 050866AF2FFCDD9500095AEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 050866E42FFCDE6600095AEE;
+			remoteInfo = "Talkode iOS";
+		};
+		0508679B2FFD71C700095AEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 050866AF2FFCDD9500095AEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 050867952FFD71C700095AEE;
+			remoteInfo = TalkodeKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		050867A22FFD71C700095AEE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0508679D2FFD71C700095AEE /* TalkodeKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050867C42FFD750600095AEE /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				050867C62FFD750800095AEE /* whisper.xcframework in Embed Frameworks */,
+				050867C32FFD750600095AEE /* llama.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050867D22FFFC8BA00095AEE /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				050867D12FFFC8BA00095AEE /* whisper.xcframework in Embed Frameworks */,
+				050867CF2FFFC8BA00095AEE /* llama.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		050866B72FFCDD9500095AEE /* Talkode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Talkode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		050866C42FFCDD9700095AEE /* TalkodeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TalkodeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		050866CE2FFCDD9700095AEE /* TalkodeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TalkodeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		050866E52FFCDE6600095AEE /* Talkode iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Talkode iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		050866F12FFCDE6800095AEE /* Talkode iOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Talkode iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		050866FB2FFCDE6800095AEE /* Talkode iOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Talkode iOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0508670C2FFCDF5900095AEE /* InfoPlist-kulcsok.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "InfoPlist-kulcsok.md"; sourceTree = "<group>"; };
+		0508670D2FFCDF5900095AEE /* Talkode-iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Talkode-iOS.entitlements"; sourceTree = "<group>"; };
+		0508670E2FFCDF5900095AEE /* Talkode-Keyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Talkode-Keyboard.entitlements"; sourceTree = "<group>"; };
+		0508670F2FFCDF5900095AEE /* Talkode-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Talkode-macOS.entitlements"; sourceTree = "<group>"; };
+		050867112FFCDF5900095AEE /* IOSDictationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSDictationManager.swift; sourceTree = "<group>"; };
+		050867122FFCDF5900095AEE /* TalkodeiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TalkodeiOSApp.swift; sourceTree = "<group>"; };
+		050867142FFCDF5900095AEE /* CloudFallbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudFallbackManager.swift; sourceTree = "<group>"; };
+		050867152FFCDF5900095AEE /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		050867162FFCDF5900095AEE /* MultipeerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipeerClient.swift; sourceTree = "<group>"; };
+		050867182FFCDF5900095AEE /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		050867192FFCDF5900095AEE /* HUDWindowManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDWindowManager.swift; sourceTree = "<group>"; };
+		0508671A2FFCDF5900095AEE /* InferenceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InferenceEngine.swift; sourceTree = "<group>"; };
+		0508671B2FFCDF5900095AEE /* LocalDictationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDictationManager.swift; sourceTree = "<group>"; };
+		0508671C2FFCDF5900095AEE /* MacContextTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacContextTracker.swift; sourceTree = "<group>"; };
+		0508671D2FFCDF5900095AEE /* MacSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSettingsView.swift; sourceTree = "<group>"; };
+		0508671E2FFCDF5900095AEE /* MultipeerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultipeerManager.swift; sourceTree = "<group>"; };
+		0508671F2FFCDF5900095AEE /* PasteboardSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasteboardSnapshot.swift; sourceTree = "<group>"; };
+		050867202FFCDF5900095AEE /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
+		050867212FFCDF5900095AEE /* TalkodeMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TalkodeMacApp.swift; sourceTree = "<group>"; };
+		050867222FFCDF5900095AEE /* TextInserter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInserter.swift; sourceTree = "<group>"; };
+		050867242FFCDF5900095AEE /* AudioRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorder.swift; sourceTree = "<group>"; };
+		050867252FFCDF5900095AEE /* AudioSample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSample.swift; sourceTree = "<group>"; };
+		050867262FFCDF5900095AEE /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryStore.swift; sourceTree = "<group>"; };
+		050867272FFCDF5900095AEE /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		050867282FFCDF5900095AEE /* ModelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelManager.swift; sourceTree = "<group>"; };
+		050867292FFCDF5900095AEE /* NetworkPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkPayload.swift; sourceTree = "<group>"; };
+		0508672A2FFCDF5900095AEE /* OutputSanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputSanitizer.swift; sourceTree = "<group>"; };
+		0508672B2FFCDF5900095AEE /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+		0508672C2FFCDF5900095AEE /* StreamingSanitizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingSanitizer.swift; sourceTree = "<group>"; };
+		0508672D2FFCDF5900095AEE /* TalkodeSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TalkodeSettings.swift; sourceTree = "<group>"; };
+		0508672F2FFCDF5900095AEE /* LlamaEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LlamaEngine.swift; sourceTree = "<group>"; };
+		050867302FFCDF5900095AEE /* WhisperTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperTranscriber.swift; sourceTree = "<group>"; };
+		050867962FFD71C700095AEE /* TalkodeKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TalkodeKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		050867BE2FFD74ED00095AEE /* llama.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = llama.xcframework; sourceTree = "<group>"; };
+		050867BF2FFD74ED00095AEE /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = whisper.xcframework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0508679E2FFD71C700095AEE /* Exceptions for "TalkodeKeyboard" folder in "TalkodeKeyboard" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 050867952FFD71C700095AEE /* TalkodeKeyboard */;
+		};
+		050867CB2FFFC60F00095AEE /* Exceptions for "Talkode iOS" folder in "Talkode iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 050866E42FFCDE6600095AEE /* Talkode iOS */;
+		};
+		050867CC2FFFC61F00095AEE /* Exceptions for "Talkode" folder in "Talkode" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 050866B62FFCDD9500095AEE /* Talkode */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		050866B92FFCDD9500095AEE /* Talkode */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				050867CC2FFFC61F00095AEE /* Exceptions for "Talkode" folder in "Talkode" target */,
+			);
+			path = Talkode;
+			sourceTree = "<group>";
+		};
+		050866C72FFCDD9700095AEE /* TalkodeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TalkodeTests;
+			sourceTree = "<group>";
+		};
+		050866D12FFCDD9700095AEE /* TalkodeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TalkodeUITests;
+			sourceTree = "<group>";
+		};
+		050866E62FFCDE6600095AEE /* Talkode iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				050867CB2FFFC60F00095AEE /* Exceptions for "Talkode iOS" folder in "Talkode iOS" target */,
+			);
+			path = "Talkode iOS";
+			sourceTree = "<group>";
+		};
+		050866F42FFCDE6800095AEE /* Talkode iOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Talkode iOSTests";
+			sourceTree = "<group>";
+		};
+		050866FE2FFCDE6800095AEE /* Talkode iOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Talkode iOSUITests";
+			sourceTree = "<group>";
+		};
+		050867972FFD71C700095AEE /* TalkodeKeyboard */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0508679E2FFD71C700095AEE /* Exceptions for "TalkodeKeyboard" folder in "TalkodeKeyboard" target */,
+			);
+			path = TalkodeKeyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		050866B42FFCDD9500095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				050867C52FFD750800095AEE /* whisper.xcframework in Frameworks */,
+				050867C22FFD750600095AEE /* llama.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866C12FFCDD9700095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866CB2FFCDD9700095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866E22FFCDE6600095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				050867D02FFFC8BA00095AEE /* whisper.xcframework in Frameworks */,
+				050867CE2FFFC8BA00095AEE /* llama.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866EE2FFCDE6800095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866F82FFCDE6800095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050867932FFD71C700095AEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		050866AE2FFCDD9500095AEE = {
+			isa = PBXGroup;
+			children = (
+				050866B92FFCDD9500095AEE /* Talkode */,
+				050866C72FFCDD9700095AEE /* TalkodeTests */,
+				050866D12FFCDD9700095AEE /* TalkodeUITests */,
+				050866E62FFCDE6600095AEE /* Talkode iOS */,
+				050866F42FFCDE6800095AEE /* Talkode iOSTests */,
+				050866FE2FFCDE6800095AEE /* Talkode iOSUITests */,
+				050867972FFD71C700095AEE /* TalkodeKeyboard */,
+				050866B82FFCDD9500095AEE /* Products */,
+				050867102FFCDF5900095AEE /* Config */,
+				050867132FFCDF5900095AEE /* iOS */,
+				050867172FFCDF5900095AEE /* Keyboard */,
+				050867232FFCDF5900095AEE /* macOS */,
+				0508672E2FFCDF5900095AEE /* Shared */,
+				050867312FFCDF5900095AEE /* SharedInference */,
+				050867BE2FFD74ED00095AEE /* llama.xcframework */,
+				050867BF2FFD74ED00095AEE /* whisper.xcframework */,
+				050867CD2FFFC8BA00095AEE /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		050866B82FFCDD9500095AEE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				050866B72FFCDD9500095AEE /* Talkode.app */,
+				050866C42FFCDD9700095AEE /* TalkodeTests.xctest */,
+				050866CE2FFCDD9700095AEE /* TalkodeUITests.xctest */,
+				050866E52FFCDE6600095AEE /* Talkode iOS.app */,
+				050866F12FFCDE6800095AEE /* Talkode iOSTests.xctest */,
+				050866FB2FFCDE6800095AEE /* Talkode iOSUITests.xctest */,
+				050867962FFD71C700095AEE /* TalkodeKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		050867102FFCDF5900095AEE /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				0508670C2FFCDF5900095AEE /* InfoPlist-kulcsok.md */,
+				0508670D2FFCDF5900095AEE /* Talkode-iOS.entitlements */,
+				0508670E2FFCDF5900095AEE /* Talkode-Keyboard.entitlements */,
+				0508670F2FFCDF5900095AEE /* Talkode-macOS.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		050867132FFCDF5900095AEE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				050867112FFCDF5900095AEE /* IOSDictationManager.swift */,
+				050867122FFCDF5900095AEE /* TalkodeiOSApp.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		050867172FFCDF5900095AEE /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				050867142FFCDF5900095AEE /* CloudFallbackManager.swift */,
+				050867152FFCDF5900095AEE /* KeyboardViewController.swift */,
+				050867162FFCDF5900095AEE /* MultipeerClient.swift */,
+			);
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
+		050867232FFCDF5900095AEE /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				050867182FFCDF5900095AEE /* HotkeyManager.swift */,
+				050867192FFCDF5900095AEE /* HUDWindowManager.swift */,
+				0508671A2FFCDF5900095AEE /* InferenceEngine.swift */,
+				0508671B2FFCDF5900095AEE /* LocalDictationManager.swift */,
+				0508671C2FFCDF5900095AEE /* MacContextTracker.swift */,
+				0508671D2FFCDF5900095AEE /* MacSettingsView.swift */,
+				0508671E2FFCDF5900095AEE /* MultipeerManager.swift */,
+				0508671F2FFCDF5900095AEE /* PasteboardSnapshot.swift */,
+				050867202FFCDF5900095AEE /* PermissionsManager.swift */,
+				050867212FFCDF5900095AEE /* TalkodeMacApp.swift */,
+				050867222FFCDF5900095AEE /* TextInserter.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		0508672E2FFCDF5900095AEE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				050867242FFCDF5900095AEE /* AudioRecorder.swift */,
+				050867252FFCDF5900095AEE /* AudioSample.swift */,
+				050867262FFCDF5900095AEE /* HistoryStore.swift */,
+				050867272FFCDF5900095AEE /* KeychainHelper.swift */,
+				050867282FFCDF5900095AEE /* ModelManager.swift */,
+				050867292FFCDF5900095AEE /* NetworkPayload.swift */,
+				0508672A2FFCDF5900095AEE /* OutputSanitizer.swift */,
+				0508672B2FFCDF5900095AEE /* PromptBuilder.swift */,
+				0508672C2FFCDF5900095AEE /* StreamingSanitizer.swift */,
+				0508672D2FFCDF5900095AEE /* TalkodeSettings.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		050867312FFCDF5900095AEE /* SharedInference */ = {
+			isa = PBXGroup;
+			children = (
+				0508672F2FFCDF5900095AEE /* LlamaEngine.swift */,
+				050867302FFCDF5900095AEE /* WhisperTranscriber.swift */,
+			);
+			path = SharedInference;
+			sourceTree = "<group>";
+		};
+		050867CD2FFFC8BA00095AEE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		050866B62FFCDD9500095AEE /* Talkode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050866D82FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "Talkode" */;
+			buildPhases = (
+				050866B32FFCDD9500095AEE /* Sources */,
+				050866B42FFCDD9500095AEE /* Frameworks */,
+				050866B52FFCDD9500095AEE /* Resources */,
+				050867C42FFD750600095AEE /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				050866B92FFCDD9500095AEE /* Talkode */,
+			);
+			name = Talkode;
+			packageProductDependencies = (
+			);
+			productName = Talkode;
+			productReference = 050866B72FFCDD9500095AEE /* Talkode.app */;
+			productType = "com.apple.product-type.application";
+		};
+		050866C32FFCDD9700095AEE /* TalkodeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050866DB2FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "TalkodeTests" */;
+			buildPhases = (
+				050866C02FFCDD9700095AEE /* Sources */,
+				050866C12FFCDD9700095AEE /* Frameworks */,
+				050866C22FFCDD9700095AEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				050866C62FFCDD9700095AEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				050866C72FFCDD9700095AEE /* TalkodeTests */,
+			);
+			name = TalkodeTests;
+			packageProductDependencies = (
+			);
+			productName = TalkodeTests;
+			productReference = 050866C42FFCDD9700095AEE /* TalkodeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		050866CD2FFCDD9700095AEE /* TalkodeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050866DE2FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "TalkodeUITests" */;
+			buildPhases = (
+				050866CA2FFCDD9700095AEE /* Sources */,
+				050866CB2FFCDD9700095AEE /* Frameworks */,
+				050866CC2FFCDD9700095AEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				050866D02FFCDD9700095AEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				050866D12FFCDD9700095AEE /* TalkodeUITests */,
+			);
+			name = TalkodeUITests;
+			packageProductDependencies = (
+			);
+			productName = TalkodeUITests;
+			productReference = 050866CE2FFCDD9700095AEE /* TalkodeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		050866E42FFCDE6600095AEE /* Talkode iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050867032FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOS" */;
+			buildPhases = (
+				050866E12FFCDE6600095AEE /* Sources */,
+				050866E22FFCDE6600095AEE /* Frameworks */,
+				050866E32FFCDE6600095AEE /* Resources */,
+				050867A22FFD71C700095AEE /* Embed Foundation Extensions */,
+				050867D22FFFC8BA00095AEE /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0508679C2FFD71C700095AEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				050866E62FFCDE6600095AEE /* Talkode iOS */,
+			);
+			name = "Talkode iOS";
+			packageProductDependencies = (
+			);
+			productName = "Talkode iOS";
+			productReference = 050866E52FFCDE6600095AEE /* Talkode iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		050866F02FFCDE6800095AEE /* Talkode iOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050867062FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOSTests" */;
+			buildPhases = (
+				050866ED2FFCDE6800095AEE /* Sources */,
+				050866EE2FFCDE6800095AEE /* Frameworks */,
+				050866EF2FFCDE6800095AEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				050866F32FFCDE6800095AEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				050866F42FFCDE6800095AEE /* Talkode iOSTests */,
+			);
+			name = "Talkode iOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Talkode iOSTests";
+			productReference = 050866F12FFCDE6800095AEE /* Talkode iOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		050866FA2FFCDE6800095AEE /* Talkode iOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 050867092FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOSUITests" */;
+			buildPhases = (
+				050866F72FFCDE6800095AEE /* Sources */,
+				050866F82FFCDE6800095AEE /* Frameworks */,
+				050866F92FFCDE6800095AEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				050866FD2FFCDE6800095AEE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				050866FE2FFCDE6800095AEE /* Talkode iOSUITests */,
+			);
+			name = "Talkode iOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Talkode iOSUITests";
+			productReference = 050866FB2FFCDE6800095AEE /* Talkode iOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		050867952FFD71C700095AEE /* TalkodeKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0508679F2FFD71C700095AEE /* Build configuration list for PBXNativeTarget "TalkodeKeyboard" */;
+			buildPhases = (
+				050867922FFD71C700095AEE /* Sources */,
+				050867932FFD71C700095AEE /* Frameworks */,
+				050867942FFD71C700095AEE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				050867972FFD71C700095AEE /* TalkodeKeyboard */,
+			);
+			name = TalkodeKeyboard;
+			packageProductDependencies = (
+			);
+			productName = TalkodeKeyboard;
+			productReference = 050867962FFD71C700095AEE /* TalkodeKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		050866AF2FFCDD9500095AEE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					050866B62FFCDD9500095AEE = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					050866C32FFCDD9700095AEE = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 050866B62FFCDD9500095AEE;
+					};
+					050866CD2FFCDD9700095AEE = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 050866B62FFCDD9500095AEE;
+					};
+					050866E42FFCDE6600095AEE = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					050866F02FFCDE6800095AEE = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 050866E42FFCDE6600095AEE;
+					};
+					050866FA2FFCDE6800095AEE = {
+						CreatedOnToolsVersion = 26.6;
+						TestTargetID = 050866E42FFCDE6600095AEE;
+					};
+					050867952FFD71C700095AEE = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = 050866B22FFCDD9500095AEE /* Build configuration list for PBXProject "Talkode" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 050866AE2FFCDD9500095AEE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 050866B82FFCDD9500095AEE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				050866B62FFCDD9500095AEE /* Talkode */,
+				050866C32FFCDD9700095AEE /* TalkodeTests */,
+				050866CD2FFCDD9700095AEE /* TalkodeUITests */,
+				050866E42FFCDE6600095AEE /* Talkode iOS */,
+				050866F02FFCDE6800095AEE /* Talkode iOSTests */,
+				050866FA2FFCDE6800095AEE /* Talkode iOSUITests */,
+				050867952FFD71C700095AEE /* TalkodeKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		050866B52FFCDD9500095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866C22FFCDD9700095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866CC2FFCDD9700095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866E32FFCDE6600095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866EF2FFCDE6800095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866F92FFCDE6800095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050867942FFD71C700095AEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		050866B32FFCDD9500095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				050867322FFCDF5900095AEE /* HotkeyManager.swift in Sources */,
+				050867332FFCDF5900095AEE /* LlamaEngine.swift in Sources */,
+				050867342FFCDF5900095AEE /* ModelManager.swift in Sources */,
+				050867352FFCDF5900095AEE /* StreamingSanitizer.swift in Sources */,
+				050867362FFCDF5900095AEE /* TextInserter.swift in Sources */,
+				050867372FFCDF5900095AEE /* KeychainHelper.swift in Sources */,
+				050867382FFCDF5900095AEE /* WhisperTranscriber.swift in Sources */,
+				050867392FFCDF5900095AEE /* InferenceEngine.swift in Sources */,
+				0508673A2FFCDF5900095AEE /* AudioRecorder.swift in Sources */,
+				0508673B2FFCDF5900095AEE /* NetworkPayload.swift in Sources */,
+				0508673C2FFCDF5900095AEE /* HUDWindowManager.swift in Sources */,
+				0508673D2FFCDF5900095AEE /* PermissionsManager.swift in Sources */,
+				0508673E2FFCDF5900095AEE /* OutputSanitizer.swift in Sources */,
+				0508673F2FFCDF5900095AEE /* HistoryStore.swift in Sources */,
+				050867402FFCDF5900095AEE /* MacSettingsView.swift in Sources */,
+				050867422FFCDF5900095AEE /* MacContextTracker.swift in Sources */,
+				050867442FFCDF5900095AEE /* PromptBuilder.swift in Sources */,
+				050867452FFCDF5900095AEE /* AudioSample.swift in Sources */,
+				050867462FFCDF5900095AEE /* MultipeerManager.swift in Sources */,
+				050867472FFCDF5900095AEE /* TalkodeMacApp.swift in Sources */,
+				050867482FFCDF5900095AEE /* PasteboardSnapshot.swift in Sources */,
+				0508674A2FFCDF5900095AEE /* TalkodeSettings.swift in Sources */,
+				0508674C2FFCDF5900095AEE /* LocalDictationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866C02FFCDD9700095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866CA2FFCDD9700095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866E12FFCDE6600095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				050867B72FFD72D800095AEE /* LlamaEngine.swift in Sources */,
+				050867A52FFD726900095AEE /* AudioSample.swift in Sources */,
+				050867B52FFD729F00095AEE /* TalkodeSettings.swift in Sources */,
+				050867A72FFD726F00095AEE /* HistoryStore.swift in Sources */,
+				050867B82FFD72DE00095AEE /* WhisperTranscriber.swift in Sources */,
+				050867B92FFD730300095AEE /* IOSDictationManager.swift in Sources */,
+				050867BA2FFD730B00095AEE /* TalkodeiOSApp.swift in Sources */,
+				050867AB2FFD727E00095AEE /* ModelManager.swift in Sources */,
+				050867A32FFD725E00095AEE /* AudioRecorder.swift in Sources */,
+				050867A92FFD727600095AEE /* KeychainHelper.swift in Sources */,
+				050867AD2FFD728400095AEE /* NetworkPayload.swift in Sources */,
+				050867AF2FFD728A00095AEE /* OutputSanitizer.swift in Sources */,
+				050867B12FFD729000095AEE /* PromptBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866ED2FFCDE6800095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050866F72FFCDE6800095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		050867922FFD71C700095AEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				050867AE2FFD728400095AEE /* NetworkPayload.swift in Sources */,
+				050867BD2FFD732E00095AEE /* MultipeerClient.swift in Sources */,
+				050867B02FFD728A00095AEE /* OutputSanitizer.swift in Sources */,
+				050867A42FFD725E00095AEE /* AudioRecorder.swift in Sources */,
+				050867A62FFD726900095AEE /* AudioSample.swift in Sources */,
+				050867B62FFD729F00095AEE /* TalkodeSettings.swift in Sources */,
+				050867BB2FFD731B00095AEE /* CloudFallbackManager.swift in Sources */,
+				050867BC2FFD732600095AEE /* KeyboardViewController.swift in Sources */,
+				050867AA2FFD727600095AEE /* KeychainHelper.swift in Sources */,
+				050867B22FFD729000095AEE /* PromptBuilder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		050866C62FFCDD9700095AEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 050866B62FFCDD9500095AEE /* Talkode */;
+			targetProxy = 050866C52FFCDD9700095AEE /* PBXContainerItemProxy */;
+		};
+		050866D02FFCDD9700095AEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 050866B62FFCDD9500095AEE /* Talkode */;
+			targetProxy = 050866CF2FFCDD9700095AEE /* PBXContainerItemProxy */;
+		};
+		050866F32FFCDE6800095AEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 050866E42FFCDE6600095AEE /* Talkode iOS */;
+			targetProxy = 050866F22FFCDE6800095AEE /* PBXContainerItemProxy */;
+		};
+		050866FD2FFCDE6800095AEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 050866E42FFCDE6600095AEE /* Talkode iOS */;
+			targetProxy = 050866FC2FFCDE6800095AEE /* PBXContainerItemProxy */;
+		};
+		0508679C2FFD71C700095AEE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 050867952FFD71C700095AEE /* TalkodeKeyboard */;
+			targetProxy = 0508679B2FFD71C700095AEE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		050866D62FFCDD9700095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		050866D72FFCDD9700095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		050866D92FFCDD9700095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Talkode/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.Talkode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		050866DA2FFCDD9700095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Talkode/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.Talkode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		050866DC2FFCDD9700095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.TalkodeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Talkode.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Talkode";
+			};
+			name = Debug;
+		};
+		050866DD2FFCDD9700095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.TalkodeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Talkode.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Talkode";
+			};
+			name = Release;
+		};
+		050866DF2FFCDD9700095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.TalkodeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Talkode;
+			};
+			name = Debug;
+		};
+		050866E02FFCDD9700095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = istvan.L.TalkodeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Talkode;
+			};
+			name = Release;
+		};
+		050867042FFCDE6800095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Talkode iOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		050867052FFCDE6800095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Talkode iOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		050867072FFCDE6800095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Talkode iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Talkode iOS";
+			};
+			name = Debug;
+		};
+		050867082FFCDE6800095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Talkode iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Talkode iOS";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0508670A2FFCDE6800095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Talkode iOS";
+			};
+			name = Debug;
+		};
+		0508670B2FFCDE6800095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Talkode iOS";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		050867A02FFD71C700095AEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-Keyboard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TalkodeKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TalkodeKeyboard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOS.TalkodeKeyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		050867A12FFD71C700095AEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Config/Talkode-Keyboard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LMDGPJU2R7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TalkodeKeyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TalkodeKeyboard;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "istvan.L.Talkode-iOS.TalkodeKeyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		050866B22FFCDD9500095AEE /* Build configuration list for PBXProject "Talkode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050866D62FFCDD9700095AEE /* Debug */,
+				050866D72FFCDD9700095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050866D82FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "Talkode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050866D92FFCDD9700095AEE /* Debug */,
+				050866DA2FFCDD9700095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050866DB2FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "TalkodeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050866DC2FFCDD9700095AEE /* Debug */,
+				050866DD2FFCDD9700095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050866DE2FFCDD9700095AEE /* Build configuration list for PBXNativeTarget "TalkodeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050866DF2FFCDD9700095AEE /* Debug */,
+				050866E02FFCDD9700095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050867032FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050867042FFCDE6800095AEE /* Debug */,
+				050867052FFCDE6800095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050867062FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050867072FFCDE6800095AEE /* Debug */,
+				050867082FFCDE6800095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		050867092FFCDE6800095AEE /* Build configuration list for PBXNativeTarget "Talkode iOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0508670A2FFCDE6800095AEE /* Debug */,
+				0508670B2FFCDE6800095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0508679F2FFD71C700095AEE /* Build configuration list for PBXNativeTarget "TalkodeKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				050867A02FFD71C700095AEE /* Debug */,
+				050867A12FFD71C700095AEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 050866AF2FFCDD9500095AEE /* Project object */;
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>A Talkode a diktáláshoz használja a mikrofont. Minden feldolgozás helyben történik.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>A Talkode a helyi hálózaton fogadja az iPhone billentyűzet hangját.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_talkode-stt._tcp</string>
+		<string>_talkode-stt._udp</string>
+	</array>
+	<key>LSUIElement</key>
+	<true/>
+</dict>
+</plist>
