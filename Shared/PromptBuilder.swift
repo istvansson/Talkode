@@ -142,10 +142,27 @@ struct PromptBuilder {
         case "hu": return "Hungarian"
         case "de": return "German"
         case "en": return "English"
-        default:
-            return Locale(identifier: "en")
-                .localizedString(forLanguageCode: String(code.prefix(2)))
-                ?? "the same language as the input"
+        case "fr": return "French"
+        case "es": return "Spanish"
+        case "it": return "Italian"
+        case "pt": return "Portuguese"
+        case "nl": return "Dutch"
+        case "pl": return "Polish"
+        case "cs": return "Czech"
+        case "sk": return "Slovak"
+        case "ro": return "Romanian"
+        case "ru": return "Russian"
+        case "uk": return "Ukrainian"
+        case "ja": return "Japanese"
+        case "zh": return "Chinese"
+        case "ko": return "Korean"
+        case "ar": return "Arabic"
+        case "tr": return "Turkish"
+        case "sv": return "Swedish"
+        case "da": return "Danish"
+        case "fi": return "Finnish"
+        case "nb": return "Norwegian"
+        default: return "the same language as the input"
         }
     }
 }

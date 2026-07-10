@@ -43,8 +43,10 @@ final class HUDWindowManager {
             context.duration = 0.2
             hudPanel?.animator().alphaValue = 0.0
         }, completionHandler: {
-            self.hudPanel?.close()
-            self.hudPanel = nil
+            MainActor.assumeIsolated {
+                self.hudPanel?.close()
+                self.hudPanel = nil
+            }
         })
     }
 }

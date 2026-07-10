@@ -2,7 +2,8 @@ import Foundation
 
 /// A teljes helyi pipeline: hang → Whisper → PromptBuilder → LlamaEngine → token-stream.
 /// Nulla hálózat, nulla külső folyamat.
-actor InferenceEngine {
+@MainActor
+final class InferenceEngine: @unchecked Sendable {
     private let transcriber: any TranscriberEngine
     private let liveTranscriber: (any TranscriberEngine)?
     private let llm: LlamaEngine

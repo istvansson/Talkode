@@ -1,7 +1,8 @@
 import SwiftUI
 import Combine
+import MultipeerConnectivity
 
-// MARK: - App belépési pont (menübár-app)
+// MARK: - App belépési pont (menübár-app + vezérlőpult-ablak)
 
 @main
 struct TalkodeMacApp: App {
@@ -15,9 +16,38 @@ struct TalkodeMacApp: App {
         }
         .menuBarExtraStyle(.window)
 
+        // Vezérlőpult-ablak: induláskor megnyílik, így ELSŐ futásnál is garantáltan
+        // van látható felület (LSUIElement mellett nincs Dock-ikon, és a menüsor-ikont
+        // notch-os gépen a zsúfolt menüsor el is rejtheti).
+        WindowGroup("Talkode", id: "talkode-panel") {
+            ControlPanelView(appModel: appModel)
+                .onAppear { NSApp.activate(ignoringOtherApps: true) }
+        }
+        .windowResizability(.contentSize)
+        .defaultPosition(.center)
+
         Settings {
             MacSettingsView(appModel: appModel)
         }
+    }
+}
+
+// MARK: - Vezérlőpult-ablak (ugyanaz a tartalom, mint a menübár-panel)
+
+struct ControlPanelView: View {
+    @ObservedObject var appModel: AppModel
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            TalkodeMenuView(appModel: appModel)
+            Divider()
+            Label("A Talkode a menüsorban él — keresd a mikrofon/letöltés ikont a jobb felső sarokban. Ez az ablak bezárható (⌘W), az app fut tovább; a menüből a »Panel« gombbal nyitható újra.",
+                  systemImage: "menubar.arrow.up.rectangle")
+                .font(.caption2)
+                .foregroundColor(.secondary)
+                .padding(12)
+        }
+        .frame(width: 360)
     }
 }
 
@@ -79,13 +109,17 @@ final class AppModel: ObservableObject {
 
         Task {
             do {
-                let engine = try await Task.detached(priority: .userInitiated) { () -> InferenceEngine in
+                // Whisper + LLaMA betöltése háttérszálon (időigényes) — @unchecked Sendable ✓
+                let (transcriber, live, llm) = try await Task.detached(priority: .userInitiated) {
+                    () -> (WhisperTranscriber, WhisperTranscriber?, LlamaEngine) in
                     let transcriber = try WhisperTranscriber(modelURL: whisperURL)
                     let live = liveURL.flatMap { try? WhisperTranscriber(modelURL: $0) }
                     let llm = try LlamaEngine(modelURL: llmURL)
-                    return InferenceEngine(transcriber: transcriber, liveTranscriber: live, llm: llm)
+                    return (transcriber, live, llm)
                 }.value
 
+                // InferenceEngine init @MainActor-on fut (könnyű, csak referenciákat tárol)
+                let engine = InferenceEngine(transcriber: transcriber, liveTranscriber: live, llm: llm)
                 let dictation = LocalDictationManager(engine: engine)
                 self.dictation = dictation
 
@@ -133,10 +167,11 @@ final class AppModel: ObservableObject {
     }
 }
 
-// MARK: - Menübár tartalom
+// MARK: - Menübár / panel tartalom
 
 struct TalkodeMenuView: View {
     @ObservedObject var appModel: AppModel
+    @Environment(\.openWindow) private var openWindow
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -171,6 +206,10 @@ struct TalkodeMenuView: View {
             Divider()
 
             HStack {
+                Button { openWindow(id: "talkode-panel") } label: {
+                    Label("Panel", systemImage: "macwindow")
+                }
+                Spacer()
                 SettingsLink { Label("Beállítások…", systemImage: "gearshape") }
                 Spacer()
                 Button("Kilépés") { NSApplication.shared.terminate(nil) }

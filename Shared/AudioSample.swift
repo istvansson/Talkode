@@ -9,9 +9,9 @@ enum AudioSample {
     static func float32DataToFloatArray(_ data: Data) -> [Float] {
         let count = data.count / MemoryLayout<Float>.size
         guard count > 0 else { return [] }
-        var result = [Float](repeating: 0, count: count)
-        _ = result.withUnsafeMutableBytes { data.copyBytes(to: $0) }
-        return result
+        return data.withUnsafeBytes { bytes in
+            Array(bytes.bindMemory(to: Float.self))
+        }
     }
 
     /// Float32 [-1, 1] → Int16 PCM

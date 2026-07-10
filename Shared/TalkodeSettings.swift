@@ -8,7 +8,12 @@ enum TalkodeSettings {
     static let appGroup = "group.com.istvan.Talkode"
 
     static var defaults: UserDefaults {
-        UserDefaults(suiteName: appGroup) ?? .standard
+        #if os(macOS)
+        // macOS-en nincs sandbox, az App Group container nem jön létre → standard defaults
+        return .standard
+        #else
+        return UserDefaults(suiteName: appGroup) ?? .standard
+        #endif
     }
 
     // MARK: Szakszótár (Whisper initial_prompt)

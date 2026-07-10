@@ -13,7 +13,7 @@ protocol TranscriberEngine: AnyObject {
 ///
 /// A whisper.xcframework a whisper.cpp GitHub release-ekből tölthető le
 /// előre lefordítva — részletek a TELEPITES.md-ben.
-final class WhisperTranscriber: TranscriberEngine {
+final class WhisperTranscriber: TranscriberEngine, @unchecked Sendable {
 
     enum TranscriberError: LocalizedError {
         case modelLoadFailed
@@ -26,12 +26,12 @@ final class WhisperTranscriber: TranscriberEngine {
         }
     }
 
-    private var context: OpaquePointer?
+    nonisolated(unsafe) private var context: OpaquePointer?
 
     /// A whisper_full NEM reentráns: minden hívás ezen a soros queue-n fut
     private let queue = DispatchQueue(label: "com.sajat.Talkode.whisper", qos: .userInitiated)
 
-    init(modelURL: URL) throws {
+    nonisolated init(modelURL: URL) throws {
         var cparams = whisper_context_default_params()
         cparams.use_gpu = true // Metal (Mac + újabb iPhone-ok)
         context = whisper_init_from_file_with_params(modelURL.path, cparams)

@@ -6,6 +6,7 @@ import Carbon.HIToolbox
 /// előzmények, iPhone-párosítás
 struct MacSettingsView: View {
     @ObservedObject var appModel: AppModel
+    @ObservedObject private var models = ModelManager.shared
 
     @State private var vocabulary = TalkodeSettings.customVocabulary
     @State private var whisperID = TalkodeSettings.selectedWhisperModelID
@@ -82,6 +83,40 @@ struct MacSettingsView: View {
                 }
             } header: {
                 Text("Modellek")
+            }
+
+            // MARK: Letöltött modellek (törlés lemezterület felszabadításához)
+            Section {
+                ForEach(ModelCatalog.all) { spec in
+                    HStack {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(spec.displayName)
+                                .font(.caption)
+                            Text(spec.approxSizeMB >= 1000
+                                 ? String(format: "%.1f GB", Double(spec.approxSizeMB) / 1000)
+                                 : "\(spec.approxSizeMB) MB")
+                                .font(.caption2).foregroundColor(.secondary)
+                        }
+                        Spacer()
+                        if models.downloadingIDs.contains(spec.id) {
+                            ProgressView().controlSize(.small)
+                        } else if ModelManager.isInstalled(spec) {
+                            HStack(spacing: 6) {
+                                Image(systemName: "checkmark.circle.fill").foregroundColor(.green).font(.caption)
+                                Button("Törlés", role: .destructive) {
+                                    models.delete(spec)
+                                }
+                                .controlSize(.small)
+                            }
+                        } else {
+                            Text("Nincs letöltve").font(.caption2).foregroundColor(.secondary)
+                        }
+                    }
+                }
+            } header: {
+                Text("Letöltött modellek")
+            } footer: {
+                Text("A törölt modell újra letölthető a menübárból. Az aktív modell törlése után az app újratöltést kér.")
             }
 
             // MARK: Viselkedés

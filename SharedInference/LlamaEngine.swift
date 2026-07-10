@@ -12,7 +12,7 @@ import llama
 /// xcframework-es API-ra épül (llama_model_load_from_file, llama_model_get_vocab,
 /// llama_init_from_model, llama_sampler_chain_*). Ha a te llama.xcframework-
 /// verziód átnevezett pár függvényt, a fordító pontosan megmutatja, mit igazíts.
-final class LlamaEngine {
+final class LlamaEngine: @unchecked Sendable {
 
     enum LlamaError: LocalizedError {
         case modelLoadFailed(String)
@@ -31,15 +31,15 @@ final class LlamaEngine {
     }
 
     /// Szálbiztos megszakítás-jelző a stream lezárásához
-    private final class CancellationFlag {
+    private final class CancellationFlag: @unchecked Sendable {
         private let lock = NSLock()
-        private var cancelled = false
-        func cancel() { lock.lock(); cancelled = true; lock.unlock() }
-        var isCancelled: Bool { lock.lock(); defer { lock.unlock() }; return cancelled }
+        private nonisolated(unsafe) var cancelled = false
+        nonisolated func cancel() { lock.withLock { cancelled = true } }
+        nonisolated var isCancelled: Bool { lock.withLock { cancelled } }
     }
 
-    private var model: OpaquePointer?
-    private var vocab: OpaquePointer?
+    nonisolated(unsafe) private var model: OpaquePointer?
+    nonisolated(unsafe) private var vocab: OpaquePointer?
 
     /// A generálás nem reentráns — soros queue-n fut
     private let queue = DispatchQueue(label: "com.sajat.Talkode.llama", qos: .userInitiated)
@@ -48,7 +48,7 @@ final class LlamaEngine {
     private let maxNewTokens: Int32
     private let batchSize: Int32 = 512
 
-    init(modelURL: URL, contextLength: Int32 = 4096, maxNewTokens: Int32 = 2048) throws {
+    nonisolated init(modelURL: URL, contextLength: Int32 = 4096, maxNewTokens: Int32 = 2048) throws {
         llama_backend_init()
 
         var mparams = llama_model_default_params()
