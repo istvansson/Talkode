@@ -183,7 +183,24 @@ struct MacSettingsView: View {
         }
         .formStyle(.grouped)
         .frame(width: 500, height: 700)
+        .background(KeyWindowActivator())
     }
+}
+
+// MARK: - Ablak fókusz-aktivátor (LSUIElement menübar-apphoz)
+
+/// NSViewRepresentable, ami a nézet NSWindow-ját közvetlenül hozzáférhetővé teszi
+/// és makeKeyAndOrderFront-ot hív — szükséges, hogy a szövegmezők billentyűzetbevitelt fogadjanak.
+private struct KeyWindowActivator: NSViewRepresentable {
+    func makeNSView(context: Context) -> NSView {
+        let view = NSView()
+        DispatchQueue.main.async {
+            NSApp.activate(ignoringOtherApps: true)
+            view.window?.makeKeyAndOrderFront(nil)
+        }
+        return view
+    }
+    func updateNSView(_ nsView: NSView, context: Context) {}
 }
 
 // MARK: - Gyorsbillentyű-felvevő
