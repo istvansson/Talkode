@@ -1,1 +1,14 @@
+# macOS
+.DS_Store
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
 *.dSYM
+*.dSYM.zip
+# Archives
+*.zip
+# Models are downloaded at runtime, never committed
+*.gguf
+ggml-*.bin
