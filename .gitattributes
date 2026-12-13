@@ -1,0 +1,3 @@
+# Prebuilt third-party frameworks: exclude from GitHub language stats
+whisper.xcframework/** linguist-vendored
+llama.xcframework/** linguist-vendored
