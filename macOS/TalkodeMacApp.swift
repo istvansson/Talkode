@@ -92,6 +92,15 @@ final class AppModel: ObservableObject {
 
     init() {
         loadEnginesIfPossible()
+        NotificationCenter.default.addObserver(
+            forName: NSApplication.willTerminateNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { [weak self] in
+                self?.multipeer?.shutdown()
+            }
+        }
     }
 
     /// Modellek megvannak → motorok betöltése háttérszálon (a 7B-s Qwen
@@ -139,6 +148,13 @@ final class AppModel: ObservableObject {
         }
     }
 
+    /// Kíméletes leállítás: MCSession lebontása, hotkey törlése, majd kilépés
+    func quit() {
+        multipeer?.shutdown()
+        hotkey = nil
+        NSApplication.shared.terminate(nil)
+    }
+
     /// Modellváltás után teljes újratöltés
     func reloadEngines() {
         dictationObserver = nil
@@ -172,6 +188,7 @@ final class AppModel: ObservableObject {
 struct TalkodeMenuView: View {
     @ObservedObject var appModel: AppModel
     @Environment(\.openWindow) private var openWindow
+    @Environment(\.openSettings) private var openSettings
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -210,9 +227,14 @@ struct TalkodeMenuView: View {
                     Label("Panel", systemImage: "macwindow")
                 }
                 Spacer()
-                SettingsLink { Label("Beállítások…", systemImage: "gearshape") }
+                Button {
+                    NSApp.activate(ignoringOtherApps: true)
+                    openSettings()
+                } label: {
+                    Label("Beállítások…", systemImage: "gearshape")
+                }
                 Spacer()
-                Button("Kilépés") { NSApplication.shared.terminate(nil) }
+                Button("Kilépés") { appModel.quit() }
             }
             .font(.caption)
         }

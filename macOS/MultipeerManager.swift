@@ -12,6 +12,7 @@ final class MultipeerManager: NSObject, ObservableObject, MCSessionDelegate, MCN
     private let engine: InferenceEngine
 
     @Published var connectedPeers: [MCPeerID] = []
+    private var didShutDown = false
 
     init(engine: InferenceEngine) {
         self.engine = engine
@@ -29,6 +30,22 @@ final class MultipeerManager: NSObject, ObservableObject, MCSessionDelegate, MCN
     func stopAdvertising() {
         advertiser?.stopAdvertisingPeer()
         advertiser = nil
+    }
+
+    func shutdown() {
+        guard !didShutDown else { return }
+        didShutDown = true
+        advertiser?.stopAdvertisingPeer()
+        advertiser?.delegate = nil
+        advertiser = nil
+        session.delegate = nil
+        session.disconnect()
+    }
+
+    deinit {
+        guard !didShutDown else { return }
+        session.delegate = nil
+        session.disconnect()
     }
 
     // Keychainben tárolt párosítási kód. ŐSZINTE KORLÁT: ez nem kriptográfiai
@@ -51,7 +68,8 @@ final class MultipeerManager: NSObject, ObservableObject, MCSessionDelegate, MCN
     }
 
     func session(_ session: MCSession, peer peerID: MCPeerID, didChange state: MCSessionState) {
-        DispatchQueue.main.async {
+        DispatchQueue.main.async { [weak self] in
+            guard let self else { return }
             if state == .connected && !self.connectedPeers.contains(peerID) {
                 self.connectedPeers.append(peerID)
             } else if state == .notConnected {
